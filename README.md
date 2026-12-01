@@ -20,10 +20,6 @@ Cyclistic, a Chicago bike-share company, wants to turn casual riders into annual
 
 I started with SQL in BigQuery and Tableau, then moved the whole analysis to R (tidyverse, lubridate, ggplot2) when the free tiers' limits got in the way.
 
-## Key findings
-
-<!-- Ahmed: add 3 one-line findings with numbers from the report, e.g. "Casual riders' rides are X min longer on average" -->
-
 ## Files
 
 | File | What it is |
